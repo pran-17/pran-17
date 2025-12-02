@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi there! 👋 I'm Praneeth VA
 
-<!--
-**pran-17/pran-17** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## > SYSTEM ID
+```bash
+┌─[praneeth@cyberspace]─[~/profile]
+└──╼ whoami
+                  ╔══════════════════════════════════════════════════════════════╗
+                  ║  NAME         │ Praneeth VA                                  ║
+                  ║  DESIGNATION  │ CS Student & Tech Innovator                  ║
+                  ║  LOCATION     │ Coimbatore, Tamil Nadu [ENCRYPTED]           ║
+                  ║  INSTITUTE    │ Coimbatore Institute of Technology           ║
+                  ║  STATUS       │ ONLINE & Hacking the Universe                ║
+                  ╚══════════════════════════════════════════════════════════════╝
 
-Here are some ideas to get you started:
+> Initializing cybersecurity protocols...  [✓]
+> Loading AI algorithms...                 [✓]
+> Blockchain networks synchronized...      [✓]
+> Development environment active...        [✓]
+> Ready for innovation...                  [✓] 
+```
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Tech
+<div align="center">
+  
+### Programming Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+
+### Technologies & Frameworks
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
+![Git](https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VSCode-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
+
+### Specialized Areas
+![Artificial Intelligence](https://img.shields.io/badge/AI-4285F4?style=for-the-badge&logo=brain&logoColor=white)
+
+</div>
